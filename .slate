@@ -199,7 +199,7 @@ layout laptop-*ext 'Fellow'                           ${left-half} ${m-right}
 layout laptop-*ext 'Fireflies'                           ${left-half} ${m-right}
 layout laptop-*ext 'Grain'                           ${left-half} ${m-right}
 layout laptop-*ext 'Photopea'                         ${left-half} ${m-right}
-layout laptop-*ext 'Gemini'                           ${left-half} ${m-right}
+layout laptop-*ext 'Gemini'                           ${left-half} ${m-right} | ${left-half-2} ${m-right} | ${left-half-3} ${m-right} | ${left-half-4} ${m-right}
 
 
 ########################
